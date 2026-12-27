@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VIDEOHUB — демонстрационный видеокаталог.">
+  <title>VIDEOHUB — Beta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">VIDEOHUB<span> BETA</span></a>
+    <form class="search" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Поиск видео..." aria-label="Поиск видео">
+      <button type="submit">Найти</button>
+    </form>
+    <button class="menu" id="menuButton" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <nav class="nav" id="nav">
+    <a class="active" href="#">Главная</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#categories">Категории</a>
+    <a href="#about">О проекте</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">ДЕМОНСТРАЦИОННАЯ ВЕРСИЯ</p>
+        <h1>Твоя видеотека<br><span>в одном месте</span></h1>
+        <p class="hero-copy">Удобный каталог, поиск и подборки видео. Это тестовый сайт с безопасными демонстрационными материалами.</p>
+        <a class="primary-link" href="#catalog">Открыть каталог</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="play">▶</div><span>VIDEOHUB</span></div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">НАВИГАЦИЯ</p><h2>Категории</h2></div>
+      </div>
+      <div class="chips">
+        <button class="chip selected" data-category="Все">Все</button>
+        <button class="chip" data-category="Документальные">Документальные</button>
+        <button class="chip" data-category="Путешествия">Путешествия</button>
+        <button class="chip" data-category="Наука">Наука</button>
+        <button class="chip" data-category="Природа">Природа</button>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">СМОТРИ И ИЗУЧАЙ</p><h2>Каталог видео</h2></div>
+        <span class="count" id="resultCount">6 видео</span>
+      </div>
+      <div class="grid" id="videoGrid">
+        <article class="video-card" data-category="Природа" data-title="Океан: подводный мир">
+          <div class="thumb ocean"><span>▶</span><small>12:45</small></div>
+          <div class="card-info"><span class="tag">Природа</span><h3>Океан: подводный мир</h3><p>Демонстрационное видео · 24 тыс. просмотров</p></div>
+        </article>
+        <article class="video-card" data-category="Путешествия" data-title="Горные маршруты">
+          <div class="thumb mountains"><span>▶</span><small>08:32</small></div>
+          <div class="card-info"><span class="tag">Путешествия</span><h3>Горные маршруты</h3><p>Демонстрационное видео · 18 тыс. просмотров</p></div>
+        </article>
+        <article class="video-card" data-category="Наука" data-title="Космос и галактики">
+          <div class="thumb space"><span>▶</span><small>15:10</small></div>
+          <div class="card-info"><span class="tag">Наука</span><h3>Космос и галактики</h3><p>Демонстрационное видео · 12 тыс. просмотров</p></div>
+        </article>
+        <article class="video-card" data-category="Документальные" data-title="История древних городов">
+          <div class="thumb city"><span>▶</span><small>21:06</small></div>
+          <div class="card-info"><span class="tag">Документальные</span><h3>История древних городов</h3><p>Демонстрационное видео · 9 тыс. просмотров</p></div>
+        </article>
+        <article class="video-card" data-category="Природа" data-title="Лесная жизнь">
+          <div class="thumb forest"><span>▶</span><small>10:18</small></div>
+          <div class="card-info"><span class="tag">Природа</span><h3>Лесная жизнь</h3><p>Демонстрационное видео · 7 тыс. просмотров</p></div>
+        </article>
+        <article class="video-card" data-category="Путешествия" data-title="Побережье и острова">
+          <div class="thumb coast"><span>▶</span><small>09:54</small></div>
+          <div class="card-info"><span class="tag">Путешествия</span><h3>Побережье и острова</h3><p>Демонстрационное видео · 5 тыс. просмотров</p></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyMessage" hidden>Ничего не найдено. Попробуй другой запрос.</p>
+    </section>
+
+    <section id="about" class="about">
+      <div><p class="eyebrow">О ПРОЕКТЕ</p><h2>VIDEOHUB Beta 0.1</h2></div>
+      <p>Это демонстрационный интерфейс для проверки структуры сайта. Здесь пока нет загрузки пользовательских файлов, рекламы или публикации контента. Добавляй только материалы, на которые у тебя есть законные права.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">VIDEOHUB<span> BETA</span></a><p>© 2026 VIDEOHUB. Демонстрационная версия.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
